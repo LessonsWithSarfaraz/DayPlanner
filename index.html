@@ -1,43 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PlanIt - Google Calendar Clone</title>
-    
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-    
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+        <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+                <title>PlanIt App</title>
+                    
+                        <meta name="apple-mobile-web-app-capable" content="yes">
+                            <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+                                <meta name="theme-color" content="#ffffff">
+                                    <link rel="apple-touch-icon" href="https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Calendar_icon_%282020%29.svg">
+                                        
+                                            <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+                                                <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+                                                    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+                                                        <script src="https://cdn.tailwindcss.com"></script>
+                                                            <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 
-    <style>
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #f1f1f1; }
-        ::-webkit-scrollbar-thumb { background: #888; border-radius: 4px; }
-        
-        .calendar-grid {
-            display: grid;
-            grid-template-columns: repeat(7, 1fr);
-            gap: 1px;
-            background-color: #e5e7eb;
-        }
-        .calendar-day {
-            min-height: 120px;
-            background-color: white;
-        }
-        .event-chip {
-            font-size: 0.75rem;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-    </style>
-</head>
+                                                                <style>
+                                                                        /* Disables pull-to-refresh on mobile to feel more like an app */
+                                                                                body { overscroll-behavior-y: none; }
+                                                                                        ::-webkit-scrollbar { width: 4px; }
+                                                                                                ::-webkit-scrollbar-track { background: transparent; }
+                                                                                                        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+                                                                                                                .calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; background-color: #e5e7eb; }
+                                                                                                                        .calendar-day { min-height: 100px; background-color: white; }
+                                                                                                                                .event-chip { font-size: 0.70rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+                                                                                                                                    </style>
+                                                                                                                                    </head>
+                                                                                                                                    
 <body class="bg-gray-50 text-gray-800 h-screen overflow-hidden">
 
     <div id="root"></div>
